@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Emmanuel Santos | Warehouse Foreman</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI", Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#1e1e1e;
+    color:#fff;
+    line-height:1.7;
+}
+
+/* HEADER */
+
+header{
+    background:rgba(0,0,0,0.95);
+    padding:18px 70px;
+    border-bottom:1px solid #222;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    backdrop-filter:blur(10px);
+}
+
+.menu{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:35px;
+    list-style:none;
+}
+
+.menu a{
+    color:#bbb;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s ease;
+    position:relative;
+}
+
+.menu a::after{
+    content:"";
+    position:absolute;
+    width:0;
+    height:2px;
+    left:0;
+    bottom:-5px;
+    background:#4da3ff;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#4da3ff;
+}
+
+.menu a:hover::after{
+    width:100%;
+}
+
+/* SECTIONS */
+
+section{
+    padding:50px 70px;
+}
+
+/* HERO */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+    flex-wrap:wrap;
+}
+
+.hero-text h1{
+    font-size:62px;
+    line-height:1.1;
+    margin-bottom:15px;
+}
+
+.hero-text p{
+    font-size:24px;
+    color:#cfcfcf;
+}
+
+/* PROFILE IMAGE */
+
+.profile-wrapper{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    padding:7px;
+    background:linear-gradient(135deg,#2196f3,#00d4ff);
+    box-shadow:0 0 50px rgba(0,149,255,0.3);
+    transition:0.4s ease;
+}
+
+.profile-wrapper:hover{
+    transform:scale(1.03);
+}
+
+.profile-wrapper img{
+    width:100%;
+    height:100%;
+    border-radius:50%;
+    object-fit:cover;
+    background:#000;
+}
+
+/* HEADINGS */
+
+h2{
+    font-size:42px;
+    margin-bottom:35px;
+    position:relative;
+    display:inline-block;
+}
+
+h2::after{
+    content:"";
+    width:60%;
+    height:4px;
+    background:#4da3ff;
+    position:absolute;
+    left:0;
+    bottom:-10px;
+    border-radius:10px;
+}
+
+/* CARDS */
+
+.card{
+    background:#111;
+    padding:35px;
+    border-radius:24px;
+    margin-bottom:30px;
+    border:1px solid #222;
+    transition:0.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.card p,
+.card li{
+    color:#ccc;
+    margin-bottom:12px;
+}
+
+ul{
+    list-style:none;
+}
+
+/* JOB TITLES */
+
+.job-role{
+    margin-top:30px;
+}
+
+.job-title{
+    font-size:22px;
+    font-weight:700;
+    color:#fff;
+    margin-bottom:15px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+.company-subtext{
+    color:#999;
+    font-style:italic;
+    margin-bottom:15px;
+}
+
+/* SERVICES */
+
+.service-cards{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.service-card{
+    flex:1 1 280px;
+    background:#111;
+    padding:30px;
+    border-radius:24px;
+    border:1px solid #222;
+    transition:0.35s ease;
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 30px rgba(0,0,0,0.45);
+}
+
+.service-card i{
+    font-size:42px;
+    margin-bottom:18px;
+    color:#4da3ff;
+}
+
+.service-card h3{
+    margin-bottom:12px;
+}
+
+/* CERTIFICATES */
+
+.certificates-container img{
+    width:100%;
+    border-radius:18px;
+    margin-top:20px;
+    border:1px solid #333;
+}
+
+/* FOOTER */
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:25px;
+    color:#999;
+    border-top:1px solid #222;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    header{
+        padding:18px 25px;
+    }
+
+    .menu{
+        justify-content:center;
+        gap:18px;
+        flex-wrap:wrap;
+    }
+
+    section{
+        padding:70px 25px;
+    }
+
+    .hero{
+        text-align:center;
+        justify-content:center;
+        min-height:auto;
+    }
+
+    .hero-text h1{
+        font-size:42px;
+    }
+
+    .hero-text p{
+        font-size:20px;
+    }
+
+    .profile-wrapper{
+        width:250px;
+        height:250px;
+    }
+
+    h2{
+        font-size:34px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="certificates.html">Certificates</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<section class="hero" id="home">
+
+    <div class="hero-text">
+        <h1>Emmanuel Santos Jr.</h1>
+        <p>Warehouse Foreman | Logistics & Inventory Specialist</p>
+    </div>
+
+    <div class="profile-wrapper">
+        <img src="profile1.png" alt="Profile Photo">
+    </div>
+
+</section>
+
+<section id="about">
+
+    <h2>PROFESSIONAL SUMMARY</h2>
+
+    <div class="card">
+
+        <p>
+            Reliable and detail oriented warehouse, logistics, and material management professional with 8+ years of experience supporting oil, gas, and petrochemical operations. Experienced in inventory control, asset tracking, warehouse coordination, shutdown project logistics, documentation management, and team supervision. Skilled in maintaining accurate inventory records, coordinating the movement and installation of equipment and supplies, and ensuring compliance with operational policies and audit requirements, and supporting efficient warehouse and supply chain operations. Strong background in logistics coordination, operational reporting, process improvement, and asset protection within fast moving industrial environments. Recently expanded expertise into data analytics and business intelligence to support data driven reporting, operational planning, and decision making. 
+        </p>
+
+    </div>
+
+</section>
+
+<section id="experience">
+
+    <h2>PROFESSIONAL EXPERIENCE</h2>
+
+    <div class="card">
+
+        <h3>
+            ARABIAN PIPELINE & SERVICES CO. LTD. (ANABEEB)
+        </h3>
+
+        <h3>Jubail & Yanbu, Kingdom of Saudi Arabia
+            </h3>
+
+            <h3>
+                December 2010 – April 2018</h3>
+                <p></p>
+
+                <h3>
+                    Positions Held:</h3>
+
+                <ul>
+                    <li>•Warehouse Foreman</li>
+                    <li>•Senior Site Storekeeper</li>
+                    <li>•Coordinator / Inspector / Records Management</li>
+
+        <div class="job-role">
+
+            <p class="job-title"><u>Warehouse Foreman</u></p>
+
+            <ul>
+                <li>•Supervised warehouse operations supporting oil, gas, and petrochemical projects</li>
+                <li>•Managed receiving, storage, issuing, and dispatch of materials</li>
+                <li>•Implemented inventory control and bin location systems</li>
+                <li>•Prepared reports and maintained documentation</li>
+                <li>•Oracle JD Edwards (Inventory & Materials Management)</li>
+                <li>•Microsoft Office Excel, Outlook and Power B.I & Google Workspace</li>
+            </ul>
+
+        </div>
+
+        <div class="job-role">
+
+            <p class="job-title"><u>SENIOR SITE STOREKEEPER (MAINTENANCE SHUTDOWN PROJECTS)</u></p>
+            <h3>Handled shutdown logistics under ANABEEB for:</h3>
+
+            <ul>
+                <li>•Saudi Aramco Company – Jubail & Yanbu, K.S.A.</li>
+                <li>•Saudi Aramco Total Refining & Petrochemical Co. (SATORP) – Jubail, K.S.A.</li>
+                <li>•Saudi Basic Industries Corporation (SABIC) – Jubail & Yanbu, K.S.A.</li>
+                <li>•Dubai Natural Gas Company (DUGAS) – Dubai, U.A.E.</li>
+            </ul>
+
+            <h3>Responsibilities included:</h3>
+
+            <ul>
+                <li>•Control of materials, tools, and equipment</li>
+                <li>•Issuance based on work permits and job orders</li>
+                <li>•Coordination with engineers and supervisors</li>
+                <li>•Inventory reporting and documentation</li>
+            </ul>
+
+        </div>
+
+        <div class="job-role">
+
+            <p class="job-title"><u>COORDINATOR / INSPECTOR / RECORDS MANAGEMENT</u></p>
+
+            <h3>FAHSS TÜV NORD (Under ANABEEB)</h3>
+
+            <ul>
+                <li>• Coordinated inspection and testing activities</li>
+                <li>• Assisted certification and compliance processes</li>
+                <li>• Maintained inspection records and documentation</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="skills">
+
+    <h2>SKILLS & TOOLS</h2>
+
+    <div class="service-cards">
+
+        <div class="service-card">
+            <i class="fas fa-warehouse"></i>
+            <h3>Warehouse Operations</h3>
+            <p>Shipping, receiving, order picking, and parts management.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fas fa-boxes"></i>
+            <h3>Inventory Systems</h3>
+            <p>Bin location tracking, audits, inventory reporting, and documentation.</p>
+        </div>
+
+        <div class="service-card">
+            <center>
+                <img src="JDE.png" alt="Oracle JD Edwards Logo" width="200">
+            </center>
+            <h3>Oracle JD Edwards</h3>
+            <p>Oracle JD Edwards is an enterprise resource planning (ERP) software suite designed to integrate and manage core business processes, including manufacturing, supply chain management, financials, and logistics.</p>
+        </div>
+        
+        <div class="service-card">
+            <center>
+                <img src="pow.png" alt="Power BI Logo" width="200">
+            </center>
+            <h3>Power BI</h3>
+            <p>Power BI is a business intelligence tool used to connect to different data sources, clean the information, and turn it into interactive dashboards and visual reports.</p>
+        </div>
+        
+        <div class="service-card">
+            <img src="gog.png" alt="Google Workspace Logo" style="width:300px; height:auto;">
+            <h3>Google Workspace</h3>
+            <p> Google Workspace is a cloud-based toolkit that connects tools like Gmail, Google Sheets, and Drive so teams can create, share, and manage work together in real time.</p>
+        </div>
+
+
+        
+        <div class="service-card">
+            <img src="ms.png" alt="Google Workspace Logo" style="width:200px; height:auto;">
+            <h3>Microsoft Office</h3>
+            <p> Microsoft Office is a software suite that includes essential business tools like Word, Excel, and PowerPoint, used to create documents, manage data spreadsheets, and build professional presentations.</p>
+        </div>
+
+        
+
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>CERTIFICATIONS & TRAINING</h2>
+
+    <div class="card">
+
+        <ul>
+            <li>• SAP BW/4HANA – SAP Learning (2026)</li>
+            <li>• SAP S/4HANA Materials Management – SAP Learning (2026)</li>
+            <li>• SAP Ariba Supply Chain Collaboration – SAP Learning (2026)</li>
+            <li>• Xero & QuickBooks ProAdvisor (2025)</li>
+            <li>• Google Data Analytics Capstone – Google/Coursera (2024)</li>
+            <li>• Power BI Desktop with Capstone Project (2024)</li>
+            <li>• Data Analytics Intermediate – BPI Foundation TechVoc (2024)</li>
+        </ul>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>EDUCATION</h2>
+
+    <div class="card">
+
+        <p>
+            <strong>B.S. Hotel & Restaurant Management</strong><br>
+            Las Piñas College (2007 – 2008)
+        </p>
+
+        <br>
+
+        <p>
+            <strong>TESDA</strong><br>
+            Basic Computer – 2009
+        </p>
+
+        <p>
+            <strong>TESDA</strong><br>
+            Programming – 2010
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="certificates">
+
+    <h2>CERTIFICATE OF EMPLOYMENT</h2>
+
+    <div class="certificates-container">
+        <img src="cert ana.png" alt="Certificate">
+    </div>
+
+</section>
+
+<footer id="contact">
+
+    <p>
+        © Emmanuel Santos | Warehouse & Logistics Professional
+    </p>
+
+</footer>
+
+</body>
+</html>
